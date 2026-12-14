@@ -1,0 +1,15 @@
+version="1.0"
+tags={
+	"Alternative History"
+	"Events"
+	"Gameplay"
+	"Map"
+	"Technologies"
+	"Balance"
+	"Graphics"
+	"Ideologies"
+	"Military"
+	"National Focuses"
+}
+name="The Faultline"
+supported_version="1.19.5.0"
