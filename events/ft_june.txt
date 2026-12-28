@@ -1,0 +1,800 @@
+add_namespace = fault
+
+country_event = {
+ id = fault.1
+ title = fault.1.t
+ desc = fault.1.d
+ picture = GFX_ft_event_start
+ is_triggered_only = yes
+ option = {
+  name = fault.1.a
+  FMO = { change_tag_from = SOV country_event = { id = fault.2 hours = 1 } }
+ }
+ option = {
+  name = fault.1.b
+  country_event = { id = fault.3 hours = 1 }
+ }
+}
+
+country_event = {
+ id = fault.2
+ immediate = { play_song = "ft24_dark" }
+ title = fault.2.t
+ desc = fault.2.d
+ picture = GFX_ft_event_n1
+ is_triggered_only = yes
+ option = {
+  name = fault.2.a
+  custom_effect_tooltip = ft_shift_3_4
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 3 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 4 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+ option = {
+  name = fault.2.b
+  custom_effect_tooltip = ft_shift_7_m2
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 7 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -2 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.3
+ immediate = { play_song = "ft24_long" }
+ title = fault.3.t
+ desc = fault.3.d
+ picture = GFX_ft_event_r1
+ is_triggered_only = yes
+ option = {
+  name = fault.3.a
+  custom_effect_tooltip = ft_shift_0_8
+   hidden_effect = { FMO = { add_to_variable = { ft_services = 8 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+ option = {
+  name = fault.3.b
+  custom_effect_tooltip = ft_shift_5_m1
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 5 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -1 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.11
+ title = fault.11.t
+ desc = fault.11.d
+ picture = GFX_ft_event_n7
+ is_triggered_only = yes
+ option = {
+  name = fault.11.a
+  custom_effect_tooltip = ft_shift_m1_8
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = -1 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 8 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+ option = {
+  name = fault.11.b
+  custom_effect_tooltip = ft_shift_7_m4
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 7 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -4 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.12
+ title = fault.12.t
+ desc = fault.12.d
+ picture = GFX_ft_event_n10
+ is_triggered_only = yes
+ option = {
+  name = fault.12.a
+  custom_effect_tooltip = ft_shift_m2_7
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = -2 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 7 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+ option = {
+  name = fault.12.b
+  custom_effect_tooltip = ft_shift_8_m3
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 8 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -3 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.13
+ title = fault.13.t
+ desc = fault.13.d
+ picture = GFX_ft_event_n3
+ is_triggered_only = yes
+ option = {
+  name = fault.13.a
+  custom_effect_tooltip = ft_shift_0_8
+   hidden_effect = { FMO = { add_to_variable = { ft_services = 8 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+ option = {
+  name = fault.13.b
+  custom_effect_tooltip = ft_shift_9_m5
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 9 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -5 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.14
+ title = fault.14.t
+ desc = fault.14.d
+ picture = GFX_ft_event_n5
+ is_triggered_only = yes
+ option = {
+  name = fault.14.a
+  custom_effect_tooltip = ft_shift_m1_9
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = -1 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 9 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+ option = {
+  name = fault.14.b
+  custom_effect_tooltip = ft_shift_8_m5
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 8 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -5 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.15
+ title = fault.15.t
+ desc = fault.15.d
+ picture = GFX_ft_event_n9
+ is_triggered_only = yes
+ option = {
+  name = fault.15.a
+  custom_effect_tooltip = ft_shift_m2_8
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = -2 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 8 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+ option = {
+  name = fault.15.b
+  custom_effect_tooltip = ft_shift_8_m2
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 8 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -2 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.16
+ title = fault.16.t
+ desc = fault.16.d
+ picture = GFX_ft_event_n11
+ is_triggered_only = yes
+ option = {
+  name = fault.16.a
+  custom_effect_tooltip = ft_shift_0_7
+   hidden_effect = { FMO = { add_to_variable = { ft_services = 7 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+ option = {
+  name = fault.16.b
+  custom_effect_tooltip = ft_shift_8_m2
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 8 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -2 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.21
+ title = fault.21.t
+ desc = fault.21.d
+ picture = GFX_ft_event_r2
+ is_triggered_only = yes
+ option = {
+  name = fault.21.a
+  custom_effect_tooltip = ft_shift_2_7
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 2 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 7 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+ option = {
+  name = fault.21.b
+  custom_effect_tooltip = ft_shift_7_m2
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 7 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -2 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.22
+ title = fault.22.t
+ desc = fault.22.d
+ picture = GFX_ft_event_r6
+ is_triggered_only = yes
+ option = {
+  name = fault.22.a
+  custom_effect_tooltip = ft_shift_1_8
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 1 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 8 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+ option = {
+  name = fault.22.b
+  custom_effect_tooltip = ft_shift_9_m3
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 9 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -3 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.23
+ title = fault.23.t
+ desc = fault.23.d
+ picture = GFX_ft_event_r3
+ is_triggered_only = yes
+ option = {
+  name = fault.23.a
+  custom_effect_tooltip = ft_shift_3_5
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 3 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 5 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+ option = {
+  name = fault.23.b
+  custom_effect_tooltip = ft_shift_8_m2
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 8 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -2 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.24
+ title = fault.24.t
+ desc = fault.24.d
+ picture = GFX_ft_event_r4
+ is_triggered_only = yes
+ option = {
+  name = fault.24.a
+  custom_effect_tooltip = ft_shift_6_7
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 6 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 7 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+ option = {
+  name = fault.24.b
+  custom_effect_tooltip = ft_shift_m3_m2
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = -3 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -2 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.25
+ title = fault.25.t
+ desc = fault.25.d
+ picture = GFX_ft_event_r5
+ is_triggered_only = yes
+ option = {
+  name = fault.25.a
+  custom_effect_tooltip = ft_shift_5_8
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 5 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 8 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+ option = {
+  name = fault.25.b
+  custom_effect_tooltip = ft_shift_m4_0
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = -4 } clamp_variable = { var = ft_accept min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.26
+ title = fault.26.t
+ desc = fault.26.d
+ picture = GFX_ft_event_r8
+ is_triggered_only = yes
+ option = {
+  name = fault.26.a
+  custom_effect_tooltip = ft_shift_10_7
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 10 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 7 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+ option = {
+  name = fault.26.b
+  custom_effect_tooltip = ft_shift_m5_m4
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = -5 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -4 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.31
+ title = fault.31.t
+ desc = fault.31.d
+ picture = GFX_ft_event_r8
+ is_triggered_only = yes
+ option = {
+  name = fault.31.a
+  country_event = { id = fault.108 hours = 1 }
+ }
+}
+
+country_event = {
+ id = fault.32
+ title = fault.32.t
+ desc = fault.32.d
+ picture = GFX_ft_event_r4
+ is_triggered_only = yes
+ option = {
+  name = fault.32.a
+  custom_effect_tooltip = ft_shift_3_1
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 3 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 1 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.33
+ title = fault.33.t
+ desc = fault.33.d
+ picture = GFX_ft_event_r4
+ is_triggered_only = yes
+ option = {
+  name = fault.33.a
+  custom_effect_tooltip = ft_shift_m1_1
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = -1 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 1 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.34
+ title = fault.34.t
+ desc = fault.34.d
+ picture = GFX_ft_event_r6
+ is_triggered_only = yes
+ option = {
+  name = fault.34.a
+  custom_effect_tooltip = ft_shift_1_3
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 1 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 3 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.35
+ title = fault.35.t
+ desc = fault.35.d
+ picture = GFX_ft_event_n5
+ is_triggered_only = yes
+ option = {
+  name = fault.35.a
+  custom_effect_tooltip = ft_shift_1_m2
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 1 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -2 } clamp_variable = { var = ft_services min = 0 max = 100 } } }
+ }
+}
+
+country_event = {
+ id = fault.41
+ title = fault.41.t
+ desc = fault.41.d
+ picture = GFX_ft_event_final
+ is_triggered_only = yes
+ option = {
+  name = fault.41.a
+  set_global_flag = ft_epilogue
+ }
+}
+
+country_event = {
+ id = fault.42
+ title = fault.42.t
+ desc = fault.42.d
+ picture = GFX_ft_event_final
+ is_triggered_only = yes
+ option = {
+  name = fault.42.a
+  set_global_flag = ft_epilogue
+ }
+}
+
+country_event = {
+ id = fault.43
+ title = fault.43.t
+ desc = fault.43.d
+ picture = GFX_ft_event_final
+ is_triggered_only = yes
+ option = {
+  name = fault.43.a
+  set_global_flag = ft_epilogue
+ }
+}
+
+country_event = {
+ id = fault.44
+ title = fault.44.t
+ desc = fault.44.d
+ picture = GFX_ft_event_final
+ is_triggered_only = yes
+ option = {
+  name = fault.44.a
+  set_global_flag = ft_epilogue
+ }
+}
+
+country_event = {
+ id = fault.101
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  if = {
+   limit = { has_completed_focus = ft_n6 is_ai = yes SOV = { is_ai = no } NOT = { has_global_flag = ft_day_1 } }
+   complete_national_focus = ft_n7
+   ft24_step_1 = yes
+  }
+  else_if = { limit = { is_ai = yes NOT = { has_global_flag = ft_day_1 } NOT = { has_global_flag = ft_done } } country_event = { id = fault.101 hours = 24 } }
+ }
+}
+country_event = {
+ id = fault.102
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  if = {
+   limit = { has_global_flag = ft_day_1 is_ai = yes SOV = { is_ai = no } NOT = { has_global_flag = ft_day_2 } }
+   complete_national_focus = ft_n8
+   ft24_step_2 = yes
+  }
+  else_if = { limit = { is_ai = yes NOT = { has_global_flag = ft_day_2 } NOT = { has_global_flag = ft_done } } country_event = { id = fault.102 hours = 24 } }
+ }
+}
+country_event = {
+ id = fault.103
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  if = {
+   limit = { has_global_flag = ft_day_2 is_ai = yes SOV = { is_ai = no } NOT = { has_global_flag = ft_day_3 } }
+   complete_national_focus = ft_n10
+   ft24_step_3 = yes
+  }
+  else_if = { limit = { is_ai = yes NOT = { has_global_flag = ft_day_3 } NOT = { has_global_flag = ft_done } } country_event = { id = fault.103 hours = 24 } }
+ }
+}
+country_event = {
+ id = fault.104
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  if = {
+   limit = { has_global_flag = ft_day_3 is_ai = yes SOV = { is_ai = no } NOT = { has_global_flag = ft_day_4 } }
+   complete_national_focus = ft_n9
+   ft24_step_4 = yes
+  }
+  else_if = { limit = { is_ai = yes NOT = { has_global_flag = ft_day_4 } NOT = { has_global_flag = ft_done } } country_event = { id = fault.104 hours = 24 } }
+ }
+}
+country_event = {
+ id = fault.105
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  if = {
+   limit = { has_global_flag = ft_day_4 is_ai = yes SOV = { is_ai = no } NOT = { has_global_flag = ft_day_5 } }
+   complete_national_focus = ft_n11
+   ft24_step_5 = yes
+  }
+  else_if = { limit = { is_ai = yes NOT = { has_global_flag = ft_day_5 } NOT = { has_global_flag = ft_done } } country_event = { id = fault.105 hours = 24 } }
+ }
+}
+country_event = {
+ id = fault.106
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  if = {
+   limit = { has_global_flag = ft_day_5 is_ai = yes SOV = { is_ai = no } NOT = { has_global_flag = ft_day_6 } }
+   complete_national_focus = ft_n12
+   ft24_step_6 = yes
+  }
+  else_if = { limit = { is_ai = yes NOT = { has_global_flag = ft_day_6 } NOT = { has_global_flag = ft_done } } country_event = { id = fault.106 hours = 24 } }
+ }
+}
+country_event = {
+ id = fault.121
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  set_global_flag = ft_issue_1
+  every_country = {
+   limit = { is_ai = no OR = { tag = SOV tag = FMO } }
+   ft_clear_paper = yes
+   set_country_flag = ft_read_1
+  }
+ }
+}
+
+country_event = {
+ id = fault.122
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  set_global_flag = ft_issue_2
+  every_country = {
+   limit = { is_ai = no OR = { tag = SOV tag = FMO } }
+   ft_clear_paper = yes
+   set_country_flag = ft_read_2
+  }
+ }
+}
+
+country_event = {
+ id = fault.123
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  set_global_flag = ft_issue_3
+  every_country = {
+   limit = { is_ai = no OR = { tag = SOV tag = FMO } }
+   ft_clear_paper = yes
+   set_country_flag = ft_read_3
+  }
+ }
+}
+
+country_event = {
+ id = fault.124
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  set_global_flag = ft_issue_4
+  every_country = {
+   limit = { is_ai = no OR = { tag = SOV tag = FMO } }
+   ft_clear_paper = yes
+   set_country_flag = ft_read_4
+  }
+ }
+}
+
+country_event = {
+ id = fault.125
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  set_global_flag = ft_issue_5
+  every_country = {
+   limit = { is_ai = no OR = { tag = SOV tag = FMO } }
+   ft_clear_paper = yes
+   set_country_flag = ft_read_5
+   set_country_flag = ft24_first_edition
+   play_song = "ft24_wagner"
+  }
+ }
+}
+
+country_event = {
+ id = fault.107
+ hidden = yes
+ is_triggered_only = yes
+ trigger = { has_global_flag = ft24_arrived NOT = { has_global_flag = ft_done } }
+ immediate = {
+  set_global_flag = ft_done
+  set_variable = { ft_control = 0 }
+  ft_clear_paper = yes
+  SOV = { ft_clear_paper = yes }
+  if = {
+   limit = { SOV = { is_ai = no } }
+   change_tag_from = SOV
+   country_event = { id = fault.31 hours = 1 }
+  }
+  else = { country_event = { id = fault.108 hours = 1 } }
+ }
+}
+
+country_event = {
+ id = fault.108
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  SOV = { every_owned_state = { add_core_of = FMO } }
+  annex_country = { target = SOV transfer_troops = yes }
+  set_capital = { state = 219 }
+  set_cosmetic_tag = FT_COMMITTEE
+  add_ideas = ft_office
+  set_global_flag = ft24_cabinet
+  set_variable = { ft24_centre = 0 }
+  load_focus_tree = { tree = ft24_chapter keep_completed = no }
+  log = "FT24_CHAPTER_2"
+  country_event = { id = fault.125 hours = 1 }
+ }
+}
+country_event = {
+ id = fault.126
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  log = "FT24_CHAPTER_1_OUTCOME"
+  if = {
+   limit = { check_variable = { ft_accept > 59 } }
+   add_ideas = ft_mandate
+   if = { limit = { check_variable = { ft_services > 59 } } country_event = { id = fault.41 hours = 1 } }
+   else = { add_ideas = ft_debt country_event = { id = fault.42 hours = 1 } }
+  }
+  else = {
+   add_ideas = ft_vacuum
+   if = { limit = { check_variable = { ft_services > 59 } } country_event = { id = fault.43 hours = 1 } }
+   else = { add_ideas = ft_debt country_event = { id = fault.44 hours = 1 } }
+  }
+
+ }
+}
+
+country_event = {
+ id = fault.109
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  set_global_flag = ft24_deadline
+  if = { limit = { has_global_flag = ft24_arrived } country_event = { id = fault.107 hours = 1 } }
+ }
+}
+country_event = {
+ id = fault.4
+ title = fault.4.t
+ desc = fault.4.d
+ picture = GFX_ft_event_start
+ is_triggered_only = yes
+ option = { name = fault.4.a FMO = { change_tag_from = ROOT country_event = { id = fault.2 hours = 1 } } }
+ option = { name = fault.4.b SOV = { change_tag_from = ROOT country_event = { id = fault.3 hours = 1 } } }
+}
+
+country_event = {
+ id = fault.110
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  if = {
+   limit = { is_ai = yes SOV = { is_ai = no }  NOT = { has_completed_focus = ft_n1 } NOT = { has_global_flag = ft_done } }
+   complete_national_focus = ft_n1
+  }
+ }
+}
+
+country_event = {
+ id = fault.111
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  if = {
+   limit = { is_ai = yes SOV = { is_ai = no } has_completed_focus = ft_n1 NOT = { has_completed_focus = ft_n3 } NOT = { has_global_flag = ft_done } }
+   complete_national_focus = ft_n3
+  }
+ }
+}
+
+country_event = {
+ id = fault.112
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  if = {
+   limit = { is_ai = yes SOV = { is_ai = no } has_completed_focus = ft_n3 NOT = { has_completed_focus = ft_n5 } NOT = { has_global_flag = ft_done } }
+   complete_national_focus = ft_n5
+  }
+ }
+}
+
+country_event = {
+ id = fault.113
+ hidden = yes
+ is_triggered_only = yes
+ immediate = {
+  if = {
+   limit = { is_ai = yes SOV = { is_ai = no } has_completed_focus = ft_n5 NOT = { has_completed_focus = ft_n6 } NOT = { has_global_flag = ft_done } }
+   complete_national_focus = ft_n6
+  }
+ }
+}
+
+country_event = {
+ id = fault.201
+ title = fault.201.t
+ desc = fault.201.d
+ picture = GFX_ft_event_p1
+ is_triggered_only = yes
+ option = {
+  name = fault.201.a
+  custom_effect_tooltip = ft24_central_tt
+  hidden_effect = { add_to_variable = { ft24_centre = 1 } }
+  add_political_power = 40
+  add_stability = -0.01
+ }
+ option = {
+  name = fault.201.b
+  custom_effect_tooltip = ft24_local_tt
+  add_political_power = -15
+  add_stability = 0.025
+ }
+}
+
+country_event = {
+ id = fault.202
+ title = fault.202.t
+ desc = fault.202.d
+ picture = GFX_ft_event_p2
+ is_triggered_only = yes
+ option = {
+  name = fault.202.a
+  custom_effect_tooltip = ft24_central_tt
+  hidden_effect = { add_to_variable = { ft24_centre = 1 } }
+  add_political_power = 45
+  add_stability = -0.01
+ }
+ option = {
+  name = fault.202.b
+  custom_effect_tooltip = ft24_local_tt
+  add_political_power = -15
+  add_stability = 0.025
+ }
+}
+
+country_event = {
+ id = fault.203
+ title = fault.203.t
+ desc = fault.203.d
+ picture = GFX_ft_event_p3
+ is_triggered_only = yes
+ option = {
+  name = fault.203.a
+  custom_effect_tooltip = ft24_central_tt
+  hidden_effect = { add_to_variable = { ft24_centre = 1 } }
+  add_political_power = 50
+  add_stability = -0.01
+ }
+ option = {
+  name = fault.203.b
+  custom_effect_tooltip = ft24_local_tt
+  add_political_power = -15
+  add_stability = 0.025
+ }
+}
+
+country_event = {
+ id = fault.204
+ title = fault.204.t
+ desc = fault.204.d
+ picture = GFX_ft_event_p4
+ is_triggered_only = yes
+ option = {
+  name = fault.204.a
+  custom_effect_tooltip = ft24_central_tt
+  hidden_effect = { add_to_variable = { ft24_centre = 1 } }
+  add_political_power = 55
+  add_stability = -0.01
+ }
+ option = {
+  name = fault.204.b
+  custom_effect_tooltip = ft24_local_tt
+  add_political_power = -15
+  add_stability = 0.025
+ }
+}
+
+country_event = {
+ id = fault.205
+ title = fault.205.t
+ desc = fault.205.d
+ picture = GFX_ft_event_p5
+ is_triggered_only = yes
+ option = {
+  name = fault.205.a
+  custom_effect_tooltip = ft24_central_tt
+  hidden_effect = { add_to_variable = { ft24_centre = 1 } }
+  add_political_power = 60
+  add_stability = -0.01
+ }
+ option = {
+  name = fault.205.b
+  custom_effect_tooltip = ft24_local_tt
+  add_political_power = -15
+  add_stability = 0.025
+ }
+}
+
+country_event = {
+ id = fault.206
+ title = fault.206.t
+ desc = fault.206.d
+ picture = GFX_ft_event_p6
+ is_triggered_only = yes
+ option = {
+  name = fault.206.a
+  custom_effect_tooltip = ft24_central_tt
+  hidden_effect = { add_to_variable = { ft24_centre = 1 } }
+  add_political_power = 65
+  add_stability = -0.01
+ }
+ option = {
+  name = fault.206.b
+  custom_effect_tooltip = ft24_local_tt
+  add_political_power = -15
+  add_stability = 0.025
+ }
+}
+
+country_event = {
+ id = fault.207
+ title = fault.207.t
+ desc = { trigger = { check_variable = { ft24_centre < 3 } } text = fault.207.d0 }
+ desc = { trigger = { check_variable = { ft24_centre = 3 } } text = fault.207.d1 }
+ desc = { trigger = { check_variable = { ft24_centre > 3 } } text = fault.207.d2 }
+ picture = GFX_ft_event_p7
+ is_triggered_only = yes
+ option = {
+  name = fault.207.a
+  set_country_flag = ft24_ended
+  if = { limit = { check_variable = { ft24_centre < 3 } } add_stability = 0.08 }
+  else_if = { limit = { check_variable = { ft24_centre > 3 } } add_political_power = 150 }
+  else = { add_political_power = 75 add_stability = 0.04 }
+ }
+}

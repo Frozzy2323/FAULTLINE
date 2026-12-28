@@ -1,0 +1,1 @@
+capital = 301 set_popularities = { neutrality = 100 } set_politics = { ruling_party = neutrality elections_allowed = no } set_research_slots = 1 set_stability = 0.58 set_war_support = 0.21 

@@ -1,0 +1,267 @@
+focus_tree = {
+ id = ft_cabinet
+ country = { base = 0 modifier = { add = 100 original_tag = SOV } }
+ default = no
+ initial_show_position = { x = 8 y = 0 }
+ continuous_focus_position = { x = 1800 y = 1200 }
+ focus = {
+  id = ft_r1
+  icon = GFX_goal_ft_r1
+  x = 8
+  y = 0
+  cost = 30
+  
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = {
+   add_political_power = 6
+   
+   if = { limit = { is_ai = no } custom_effect_tooltip = ft_shift_2_3
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 2 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 3 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+  }
+ }
+ focus = {
+  id = ft_r2
+  icon = GFX_goal_ft_r2
+  x = 6
+  y = 1
+  cost = 30
+  prerequisite = { focus = ft_r1 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = {
+   add_political_power = 6
+   
+   if = { limit = { is_ai = no } custom_effect_tooltip = ft_shift_m5_0
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = -5 } clamp_variable = { var = ft_accept min = 0 max = 100 } } } }
+  }
+ }
+ focus = {
+  id = ft_r3
+  icon = GFX_goal_ft_r3
+  x = 10
+  y = 1
+  cost = 30
+  prerequisite = { focus = ft_r1 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = {
+   add_political_power = 6
+   
+   if = { limit = { is_ai = no } custom_effect_tooltip = ft_shift_3_5
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 3 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 5 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+  }
+ }
+ focus = {
+  id = ft_r4
+  icon = GFX_goal_ft_r4
+  x = 6
+  y = 2
+  cost = 30
+  prerequisite = { focus = ft_r2 focus = ft_r3 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = {
+   add_political_power = 6
+   
+   if = { limit = { is_ai = no } custom_effect_tooltip = ft_shift_0_8
+   hidden_effect = { FMO = { add_to_variable = { ft_services = 8 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+  }
+ }
+ focus = {
+  id = ft_r5
+  icon = GFX_goal_ft_r5
+  x = 10
+  y = 2
+  cost = 30
+  prerequisite = { focus = ft_r2 focus = ft_r3 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = {
+   add_political_power = 6
+   add_ideas = ft_local
+   if = { limit = { is_ai = no } custom_effect_tooltip = ft_shift_3_10
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 3 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 10 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+  }
+ }
+ focus = {
+  id = ft_r6
+  icon = GFX_goal_ft_r6
+  x = 8
+  y = 3
+  cost = 30
+  prerequisite = { focus = ft_r4 focus = ft_r5 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = {
+   add_political_power = 6
+   add_ideas = ft_dispatch
+   if = { limit = { is_ai = no } custom_effect_tooltip = ft_shift_0_9
+   hidden_effect = { FMO = { add_to_variable = { ft_services = 9 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+  }
+ }
+ focus = {
+  id = ft_r7
+  icon = GFX_goal_ft_r7
+  x = 8
+  y = 4
+  cost = 30
+  prerequisite = { focus = ft_r6 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = {
+   add_political_power = 6
+   
+   if = { limit = { is_ai = no } custom_effect_tooltip = ft_shift_m4_5
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = -4 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 5 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+  }
+ }
+ focus = {
+  id = ft_r8
+  icon = GFX_goal_ft_r8
+  x = 8
+  y = 5
+  cost = 30
+  prerequisite = { focus = ft_r7 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = {
+   add_political_power = 6
+   
+   if = { limit = { is_ai = no } custom_effect_tooltip = ft_shift_2_10
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 2 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 10 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+  }
+ }
+ focus = {
+  id = ft_r9
+  icon = GFX_goal_ft_r9
+  x = 0
+  y = 1
+  cost = 30
+  prerequisite = { focus = ft_r1 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_political_power = 15 custom_effect_tooltip = ft24_effect_r9 hidden_effect = { FMO = { add_to_variable = { ft_accept = 3 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 3 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ focus = {
+  id = ft_r10
+  icon = GFX_goal_ft_r10
+  x = 0
+  y = 2
+  cost = 30
+  prerequisite = { focus = ft_r9 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_stability = 0.02 custom_effect_tooltip = ft24_effect_r10 hidden_effect = { FMO = { add_to_variable = { ft_accept = -4 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 5 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ focus = {
+  id = ft_r11
+  icon = GFX_goal_ft_r11
+  x = 0
+  y = 3
+  cost = 30
+  prerequisite = { focus = ft_r10 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_political_power = -15 custom_effect_tooltip = ft24_effect_r11 hidden_effect = { FMO = { add_to_variable = { ft_accept = 3 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 9 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ focus = {
+  id = ft_r12
+  icon = GFX_goal_ft_r12
+  x = 3
+  y = 1
+  cost = 30
+  prerequisite = { focus = ft_r1 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_stability = 0.02 custom_effect_tooltip = ft24_effect_r12 hidden_effect = { FMO = { add_to_variable = { ft_accept = 1 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 7 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ focus = {
+  id = ft_r13
+  icon = GFX_goal_ft_r13
+  x = 3
+  y = 2
+  cost = 30
+  prerequisite = { focus = ft_r12 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_political_power = -10 custom_effect_tooltip = ft24_effect_r13 hidden_effect = { FMO = { add_to_variable = { ft_accept = 2 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 7 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ focus = {
+  id = ft_r14
+  icon = GFX_goal_ft_r14
+  x = 3
+  y = 3
+  cost = 30
+  prerequisite = { focus = ft_r13 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_stability = 0.03 custom_effect_tooltip = ft24_effect_r14 hidden_effect = { FMO = { add_to_variable = { ft_accept = 5 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 8 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ focus = {
+  id = ft_r15
+  icon = GFX_goal_ft_r15
+  x = 13
+  y = 1
+  cost = 30
+  prerequisite = { focus = ft_r1 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_political_power = 10 custom_effect_tooltip = ft24_effect_r15 hidden_effect = { FMO = { add_to_variable = { ft_accept = 6 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 2 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ focus = {
+  id = ft_r16
+  icon = GFX_goal_ft_r16
+  x = 13
+  y = 2
+  cost = 30
+  prerequisite = { focus = ft_r15 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_stability = 0.015 custom_effect_tooltip = ft24_effect_r16 hidden_effect = { FMO = { add_to_variable = { ft_accept = 4 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 5 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ focus = {
+  id = ft_r17
+  icon = GFX_goal_ft_r17
+  x = 13
+  y = 3
+  cost = 30
+  prerequisite = { focus = ft_r16 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_political_power = -10 custom_effect_tooltip = ft24_effect_r17 hidden_effect = { FMO = { add_to_variable = { ft_accept = 4 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 9 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ focus = {
+  id = ft_r18
+  icon = GFX_goal_ft_r18
+  x = 16
+  y = 1
+  cost = 30
+  prerequisite = { focus = ft_r1 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_political_power = 20 custom_effect_tooltip = ft24_effect_r18 hidden_effect = { FMO = { add_to_variable = { ft_accept = -3 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 4 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ focus = {
+  id = ft_r19
+  icon = GFX_goal_ft_r19
+  x = 16
+  y = 2
+  cost = 30
+  prerequisite = { focus = ft_r18 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_stability = 0.02 custom_effect_tooltip = ft24_effect_r19 hidden_effect = { FMO = { add_to_variable = { ft_accept = 6 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 2 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ focus = {
+  id = ft_r20
+  icon = GFX_goal_ft_r20
+  x = 16
+  y = 3
+  cost = 30
+  prerequisite = { focus = ft_r19 }
+  available = { NOT = { has_global_flag = ft_done } }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_political_power = 25 custom_effect_tooltip = ft24_effect_r20 hidden_effect = { FMO = { add_to_variable = { ft_accept = 8 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 6 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+}

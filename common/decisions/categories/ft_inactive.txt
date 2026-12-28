@@ -1,0 +1,1 @@
+ft24_inactive = { icon = GFX_decision_category_ft_politics allowed = { always = no } visible = { always = no } }

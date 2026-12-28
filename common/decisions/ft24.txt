@@ -1,0 +1,157 @@
+ft_board = {
+ ft_emergency = {
+  icon = ft_politics
+  visible = { NOT = { has_global_flag = ft_started } }
+  cost = 0
+  ai_will_do = { factor = 0 }
+  complete_effect = { ft24_boot = yes ft24_pick = yes }
+ }
+ ft_dec_1 = {
+  icon = ft_politics
+  visible = { tag = FMO has_global_flag = ft_started NOT = { has_global_flag = ft_done } }
+  available = { always = yes }
+  cost = 18
+  fire_only_once = yes
+  ai_will_do = { factor = 0 }
+  complete_effect = { custom_effect_tooltip = ft_shift_2_7
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 2 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 7 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ ft_dec_2 = {
+  icon = ft_politics
+  visible = { tag = FMO has_global_flag = ft_started NOT = { has_global_flag = ft_done } }
+  available = { always = yes }
+  cost = 15
+  fire_only_once = yes
+  ai_will_do = { factor = 0 }
+  complete_effect = { custom_effect_tooltip = ft_shift_8_m3
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 8 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -3 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ ft_dec_3 = {
+  icon = ft_politics
+  visible = { tag = FMO has_global_flag = ft_started NOT = { has_global_flag = ft_done } }
+  available = { has_global_flag = ft_day_2 }
+  cost = 25
+  fire_only_once = yes
+  ai_will_do = { factor = 0 }
+  complete_effect = { custom_effect_tooltip = ft_shift_4_6
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 4 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 6 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ ft_dec_4 = {
+  icon = ft_politics
+  visible = { tag = FMO has_global_flag = ft_started NOT = { has_global_flag = ft_done } }
+  available = { has_global_flag = ft_day_4 }
+  cost = 25
+  fire_only_once = yes
+  ai_will_do = { factor = 0 }
+  complete_effect = { custom_effect_tooltip = ft_shift_8_1
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 8 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 1 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ ft_dec_5 = {
+  icon = ft_politics
+  visible = { tag = FMO has_global_flag = ft_started NOT = { has_global_flag = ft_done } }
+  available = { has_global_flag = ft_day_5 }
+  cost = 20
+  fire_only_once = yes
+  ai_will_do = { factor = 0 }
+  complete_effect = { custom_effect_tooltip = ft_shift_m3_11
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = -3 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 11 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ ft_dec_6 = {
+  icon = ft_politics
+  visible = { tag = SOV has_global_flag = ft_started NOT = { has_global_flag = ft_done } }
+  available = { always = yes }
+  cost = 20
+  fire_only_once = yes
+  ai_will_do = { factor = 0 }
+  complete_effect = { custom_effect_tooltip = ft_shift_0_9
+   hidden_effect = { FMO = { add_to_variable = { ft_services = 9 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ ft_dec_7 = {
+  icon = ft_politics
+  visible = { tag = SOV has_global_flag = ft_started NOT = { has_global_flag = ft_done } }
+  available = { always = yes }
+  cost = 16
+  fire_only_once = yes
+  ai_will_do = { factor = 0 }
+  complete_effect = { custom_effect_tooltip = ft_shift_m7_m3
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = -7 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = -3 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ ft_dec_8 = {
+  icon = ft_politics
+  visible = { tag = SOV has_global_flag = ft_started NOT = { has_global_flag = ft_done } }
+  available = { has_global_flag = ft_day_1 }
+  cost = 18
+  fire_only_once = yes
+  ai_will_do = { factor = 0 }
+  complete_effect = { custom_effect_tooltip = ft_shift_2_8
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 2 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 8 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ ft_dec_9 = {
+  icon = ft_politics
+  visible = { tag = SOV has_global_flag = ft_started NOT = { has_global_flag = ft_done } }
+  available = { has_global_flag = ft_day_3 }
+  cost = 24
+  fire_only_once = yes
+  ai_will_do = { factor = 0 }
+  complete_effect = { custom_effect_tooltip = ft_shift_4_6
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 4 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 6 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+ ft_dec_10 = {
+  icon = ft_politics
+  visible = { tag = SOV has_global_flag = ft_started NOT = { has_global_flag = ft_done } }
+  available = { has_global_flag = ft_day_5 }
+  cost = 20
+  fire_only_once = yes
+  ai_will_do = { factor = 0 }
+  complete_effect = { custom_effect_tooltip = ft_shift_4_10
+   hidden_effect = { FMO = { add_to_variable = { ft_accept = 4 } clamp_variable = { var = ft_accept min = 0 max = 100 } add_to_variable = { ft_services = 10 } clamp_variable = { var = ft_services min = 0 max = 100 } } } }
+ }
+}
+ft_archive = {
+ ft_paper_1 = {
+  icon = ft_politics
+  visible = { has_global_flag = ft_issue_1 }
+  cost = 0
+  ai_will_do = { factor = 0 }
+  complete_effect = { hidden_effect = { ft_clear_paper = yes set_country_flag = ft_read_1 } }
+ }
+ ft_paper_2 = {
+  icon = ft_politics
+  visible = { has_global_flag = ft_issue_2 }
+  cost = 0
+  ai_will_do = { factor = 0 }
+  complete_effect = { hidden_effect = { ft_clear_paper = yes set_country_flag = ft_read_2 } }
+ }
+ ft_paper_3 = {
+  icon = ft_politics
+  visible = { has_global_flag = ft_issue_3 }
+  cost = 0
+  ai_will_do = { factor = 0 }
+  complete_effect = { hidden_effect = { ft_clear_paper = yes set_country_flag = ft_read_3 } }
+ }
+ ft_paper_4 = {
+  icon = ft_politics
+  visible = { has_global_flag = ft_issue_4 }
+  cost = 0
+  ai_will_do = { factor = 0 }
+  complete_effect = { hidden_effect = { ft_clear_paper = yes set_country_flag = ft_read_4 } }
+ }
+ ft_paper_5 = {
+  icon = ft_politics
+  visible = { has_global_flag = ft_issue_5 }
+  cost = 0
+  ai_will_do = { factor = 0 }
+  complete_effect = { hidden_effect = { ft_clear_paper = yes set_country_flag = ft_read_5 play_song = "ft24_wagner" } }
+ }
+ ft_dismiss = { icon = ft_politics visible = { OR = { has_country_flag = ft_read_1 has_country_flag = ft_read_2 has_country_flag = ft_read_3 has_country_flag = ft_read_4 has_country_flag = ft_read_5 } } cost = 0 ai_will_do = { factor = 0 } complete_effect = { ft_clear_paper = yes } }
+}
+
+ft_rescue = {
+ ft_reselect = {
+  icon = ft_politics
+  visible = { is_ai = no NOT = { has_global_flag = ft_done } }
+  cost = 0
+  ai_will_do = { factor = 0 }
+  complete_effect = { ft24_boot = yes set_global_flag = ft24_picked country_event = { id = fault.4 hours = 1 } }
+ }
+}

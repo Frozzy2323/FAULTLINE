@@ -1,0 +1,1 @@
+state = { id = 515 name = "STATE_515" manpower = 8285886 state_category = wasteland impassable = yes history = { owner = ALG add_core_of = ALG buildings = { infrastructure = 0 } } provinces = { 1956 4913 7939 8028 8128 10758 10780 10805 10917 } }

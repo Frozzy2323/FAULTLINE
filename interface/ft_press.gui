@@ -1,0 +1,62 @@
+guiTypes = {
+ containerWindowType = {
+  name = "ft_page_1"
+  orientation = center
+  position = { x = -230 y = -300 }
+  size = { width = 460 height = 600 }
+  moveable = no
+  buttonType = {
+   name = "ft_dismiss_1"
+   position = { x = 0 y = 0 }
+   spriteType = "GFX_ft_page_1"
+  }
+ }
+ containerWindowType = {
+  name = "ft_page_2"
+  orientation = center
+  position = { x = -230 y = -300 }
+  size = { width = 460 height = 600 }
+  moveable = no
+  buttonType = {
+   name = "ft_dismiss_2"
+   position = { x = 0 y = 0 }
+   spriteType = "GFX_ft_page_2"
+  }
+ }
+ containerWindowType = {
+  name = "ft_page_3"
+  orientation = center
+  position = { x = -230 y = -300 }
+  size = { width = 460 height = 600 }
+  moveable = no
+  buttonType = {
+   name = "ft_dismiss_3"
+   position = { x = 0 y = 0 }
+   spriteType = "GFX_ft_page_3"
+  }
+ }
+ containerWindowType = {
+  name = "ft_page_4"
+  orientation = center
+  position = { x = -230 y = -300 }
+  size = { width = 460 height = 600 }
+  moveable = no
+  buttonType = {
+   name = "ft_dismiss_4"
+   position = { x = 0 y = 0 }
+   spriteType = "GFX_ft_page_4"
+  }
+ }
+ containerWindowType = {
+  name = "ft_page_5"
+  orientation = center
+  position = { x = -480 y = -279 }
+  size = { width = 960 height = 558 }
+  moveable = no
+  buttonType = {
+   name = "ft_dismiss_5"
+   position = { x = 0 y = 0 }
+   spriteType = "GFX_ft_page_5"
+  }
+ }
+}

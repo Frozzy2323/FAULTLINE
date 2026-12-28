@@ -1,9 +1,0 @@
-characters = {
-    FMO_prigozhin = {
-        name = FMO_prigozhin
-        country_leader = {
-            ideology = despotism
-            traits = { }
-        }
-    }
-}

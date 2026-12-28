@@ -1,0 +1,4 @@
+music = { name = "ft24_dark" file = "ft24_dark.ogg" volume = 0.59 }
+music = { name = "ft24_long" file = "ft24_long.ogg" volume = 0.53 }
+music = { name = "ft24_descent" file = "ft24_descent.ogg" volume = 0.57 }
+music = { name = "ft24_wagner" file = "ft24_wagner.ogg" volume = 0.66 }

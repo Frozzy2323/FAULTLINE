@@ -1,0 +1,3 @@
+state = { id = 538 name = "STATE_538" manpower = 22729809 state_category = pastoral  resources = { 
+		rubber = 5.000
+	 } history = { owner = COG add_core_of = COG victory_points = { 988 2 } buildings = { infrastructure = 1 industrial_complex = 1 } } provinces = { 988 7219 7931 8048 10071 10883 10951 12741 12824 } }

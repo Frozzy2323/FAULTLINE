@@ -1,0 +1,1 @@
+state = { id = 832 name = "STATE_832" manpower = 874998 state_category = pastoral  history = { owner = TMS add_core_of = TMS victory_points = { 1493 1 } buildings = { infrastructure = 1 industrial_complex = 1 } } provinces = { 1493 1649 7618 10485 } }

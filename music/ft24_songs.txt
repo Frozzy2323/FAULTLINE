@@ -1,0 +1,5 @@
+music_station = "base_music"
+music = { song = "ft24_dark" chance = { base = 5 } }
+music = { song = "ft24_long" chance = { base = 5 } }
+music = { song = "ft24_descent" chance = { base = 5 } }
+music = { song = "ft24_wagner" chance = { base = 0 } }

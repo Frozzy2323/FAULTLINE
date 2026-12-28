@@ -1,0 +1,2 @@
+focus_tree = { id = italian_focus country = { base = 0 } default = no focus = { id = ft24_unused_0 icon = GFX_goal_ft_r3 x = 0 y = 0 cost = 30 available = { always = no } completion_reward = { } } }
+focus_tree = { id = soviet_focus country = { base = 0 } default = no focus = { id = ft24_unused_1 icon = GFX_goal_ft_r3 x = 0 y = 0 cost = 30 available = { always = no } completion_reward = { } } }

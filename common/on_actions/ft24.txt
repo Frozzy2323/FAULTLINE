@@ -1,0 +1,4 @@
+on_actions = {
+ on_startup = { effect = { ft24_boot = yes ft24_pick = yes } }
+ on_daily = { effect = { if = { limit = { NOT = { has_global_flag = ft_done } } ft24_boot = yes ft24_pick = yes } } }
+}

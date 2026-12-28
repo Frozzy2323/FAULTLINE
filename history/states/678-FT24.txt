@@ -1,0 +1,1 @@
+state = { id = 678 name = "STATE_678" manpower = 525 state_category = wasteland  history = { owner = SAU add_core_of = SAU buildings = { infrastructure = 1 } } provinces = { 4932 5081 8118 12740 } }

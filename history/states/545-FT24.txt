@@ -1,0 +1,1 @@
+state = { id = 545 name = "STATE_545" manpower = 16000000 state_category = pastoral  history = { owner = ZIM add_core_of = ZIM victory_points = { 10929 1 } buildings = { infrastructure = 2 } } provinces = { 1874 2151 2216 4851 7842 10929 } }

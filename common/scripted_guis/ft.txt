@@ -1,0 +1,32 @@
+scripted_gui = {
+ ft_press_1 = {
+  context_type = player_context
+  window_name = "ft_page_1"
+  visible = { has_country_flag = ft_read_1 }
+  effects = { ft_dismiss_1_click = { ft_clear_paper = yes } }
+ }
+ ft_press_2 = {
+  context_type = player_context
+  window_name = "ft_page_2"
+  visible = { has_country_flag = ft_read_2 }
+  effects = { ft_dismiss_2_click = { ft_clear_paper = yes } }
+ }
+ ft_press_3 = {
+  context_type = player_context
+  window_name = "ft_page_3"
+  visible = { has_country_flag = ft_read_3 }
+  effects = { ft_dismiss_3_click = { ft_clear_paper = yes } }
+ }
+ ft_press_4 = {
+  context_type = player_context
+  window_name = "ft_page_4"
+  visible = { has_country_flag = ft_read_4 }
+  effects = { ft_dismiss_4_click = { ft_clear_paper = yes } }
+ }
+ ft_press_5 = {
+  context_type = player_context
+  window_name = "ft_page_5"
+  visible = { has_country_flag = ft_read_5 }
+  effects = { ft_dismiss_5_click = { ft_clear_paper = yes } }
+ }
+}

@@ -1,0 +1,3 @@
+state = { id = 777 name = "STATE_777" manpower = 9000000 state_category = pastoral  history = { owner = TOG add_core_of = TOG victory_points = { 1951 1 } buildings = { infrastructure = 2 1951 = { naval_base = 1
+
+			 } } } provinces = { 1951 12843 13212 } }

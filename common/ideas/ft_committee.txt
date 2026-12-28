@@ -1,0 +1,5 @@
+ideas = { country = {
+  ft24_vertical = { picture = ft_p11 allowed = { always = yes } removal_cost = -1 modifier = { political_power_gain = 0.6 stability_factor = -0.02 } }
+  ft24_rebuild = { picture = ft_p21 allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.12 industrial_capacity_factory = 0.05 } }
+  ft24_regions = { picture = ft_p31 allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.08 political_power_gain = 0.15 } }
+ } }

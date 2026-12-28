@@ -1,0 +1,159 @@
+ft24_boot = {
+ if = {
+  limit = { NOT = { has_global_flag = ft_started } }
+  set_global_flag = ft_started
+  FMO = {
+   log = "FT24_START June 2023"
+   set_variable = { ft_accept = 30 }
+   set_variable = { ft_services = 48 }
+   set_variable = { ft_control = 94 }
+   add_ideas = ft_fatigue
+   country_event = { id = fault.110 days = 30 }
+   country_event = { id = fault.111 days = 60 }
+   country_event = { id = fault.112 days = 90 }
+   country_event = { id = fault.113 days = 120 }
+   country_event = { id = fault.101 days = 150 }
+   country_event = { id = fault.102 days = 180 }
+   country_event = { id = fault.103 days = 210 }
+   country_event = { id = fault.104 days = 240 }
+   country_event = { id = fault.105 days = 270 }
+   country_event = { id = fault.106 days = 300 }
+   country_event = { id = fault.109 days = 120 }
+
+  }
+  SOV = {
+   add_ideas = ft_chain
+
+  }
+ }
+}
+ft_clear_paper = {
+ clr_country_flag = ft_read_1
+ clr_country_flag = ft_read_2
+ clr_country_flag = ft_read_3
+ clr_country_flag = ft_read_4
+ if = {
+  limit = { has_country_flag = ft_read_5 has_country_flag = ft24_first_edition }
+  clr_country_flag = ft24_first_edition
+  country_event = { id = fault.126 hours = 1 }
+ }
+ clr_country_flag = ft_read_5
+}
+
+ft24_pick = {
+ every_country = {
+  limit = { is_ai = no NOT = { has_global_flag = ft24_picked } }
+  set_global_flag = ft24_picked
+  log = "FT24_PLAYER [This.GetTag]"
+  if = { limit = { tag = FMO } country_event = { id = fault.2 hours = 1 } }
+  else_if = { limit = { tag = SOV } country_event = { id = fault.1 hours = 1 } }
+  else = { country_event = { id = fault.4 hours = 1 } }
+ }
+}
+ft24_step_1 = {
+ if = {
+  limit = { NOT = { has_global_flag = ft_day_1 }  }
+  set_global_flag = ft_day_1
+  play_song = "ft24_descent"
+  log = "FT24_STEP_1 [Root.GetTag]"
+  set_variable = { ft_control = 81 }
+  add_to_variable = { ft_accept = -2 }
+  clamp_variable = { var = ft_accept min = 0 max = 100 }
+  add_to_variable = { ft_services = -6 }
+  clamp_variable = { var = ft_services min = 0 max = 100 }
+  218 = { add_core_of = FMO transfer_state_to = FMO }
+  set_capital = { state = 218 }
+  SOV = { add_stability = -0.035 }
+  if = { limit = { is_ai = no } country_event = { id = fault.11 hours = 1 } }
+  SOV = { if = { limit = { is_ai = no } country_event = { id = fault.21 hours = 1 } } }
+  country_event = { id = fault.121 hours = 9 }
+ }
+}
+ft24_step_2 = {
+ if = {
+  limit = { NOT = { has_global_flag = ft_day_2 } has_global_flag = ft_day_1 }
+  set_global_flag = ft_day_2
+  log = "FT24_STEP_2 [Root.GetTag]"
+  set_variable = { ft_control = 68 }
+  add_to_variable = { ft_accept = -2 }
+  clamp_variable = { var = ft_accept min = 0 max = 100 }
+  add_to_variable = { ft_services = -6 }
+  clamp_variable = { var = ft_services min = 0 max = 100 }
+  245 = { add_core_of = FMO transfer_state_to = FMO }
+  SOV = { add_stability = -0.035 }
+  if = { limit = { is_ai = no } country_event = { id = fault.12 hours = 1 } }
+  SOV = { if = { limit = { is_ai = no } country_event = { id = fault.22 hours = 1 } } }
+ }
+}
+ft24_step_3 = {
+ if = {
+  limit = { NOT = { has_global_flag = ft_day_3 } has_global_flag = ft_day_2 }
+  set_global_flag = ft_day_3
+  log = "FT24_STEP_3 [Root.GetTag]"
+  set_variable = { ft_control = 55 }
+  add_to_variable = { ft_accept = -2 }
+  clamp_variable = { var = ft_accept min = 0 max = 100 }
+  add_to_variable = { ft_services = -6 }
+  clamp_variable = { var = ft_services min = 0 max = 100 }
+  260 = { add_core_of = FMO transfer_state_to = FMO }
+  SOV = { add_stability = -0.035 }
+  if = { limit = { is_ai = no } country_event = { id = fault.13 hours = 1 } }
+  SOV = { if = { limit = { is_ai = no } country_event = { id = fault.23 hours = 1 } } }
+  country_event = { id = fault.122 hours = 9 }
+  every_country = { limit = { is_ai = no OR = { tag = SOV tag = FMO } } if = { limit = { FMO = { check_variable = { ft_accept > 47 } } } country_event = { id = fault.32 hours = 6 } } else = { country_event = { id = fault.33 hours = 6 } } }
+ }
+}
+ft24_step_4 = {
+ if = {
+  limit = { NOT = { has_global_flag = ft_day_4 } has_global_flag = ft_day_3 }
+  set_global_flag = ft_day_4
+  log = "FT24_STEP_4 [Root.GetTag]"
+  set_variable = { ft_control = 40 }
+  add_to_variable = { ft_accept = -2 }
+  clamp_variable = { var = ft_accept min = 0 max = 100 }
+  add_to_variable = { ft_services = -6 }
+  clamp_variable = { var = ft_services min = 0 max = 100 }
+  258 = { add_core_of = FMO transfer_state_to = FMO }
+  if = { limit = { check_variable = { ft_accept > 47 } } 257 = { add_core_of = FMO transfer_state_to = FMO } }
+  SOV = { add_stability = -0.035 }
+  if = { limit = { is_ai = no } country_event = { id = fault.14 hours = 1 } }
+  SOV = { if = { limit = { is_ai = no } country_event = { id = fault.24 hours = 1 } } }
+  country_event = { id = fault.123 hours = 9 }
+  every_country = { limit = { is_ai = no OR = { tag = SOV tag = FMO } } if = { limit = { FMO = { check_variable = { ft_services > 54 } } } country_event = { id = fault.34 hours = 6 } } else = { country_event = { id = fault.35 hours = 6 } } }
+ }
+}
+ft24_step_5 = {
+ if = {
+  limit = { NOT = { has_global_flag = ft_day_5 } has_global_flag = ft_day_4 }
+  set_global_flag = ft_day_5
+  log = "FT24_STEP_5 [Root.GetTag]"
+  set_variable = { ft_control = 25 }
+  add_to_variable = { ft_accept = -2 }
+  clamp_variable = { var = ft_accept min = 0 max = 100 }
+  add_to_variable = { ft_services = -6 }
+  clamp_variable = { var = ft_services min = 0 max = 100 }
+  223 = { add_core_of = FMO transfer_state_to = FMO }
+  SOV = { add_stability = -0.035 }
+  if = { limit = { is_ai = no } country_event = { id = fault.15 hours = 1 } }
+  SOV = { if = { limit = { is_ai = no } country_event = { id = fault.25 hours = 1 } } }
+  country_event = { id = fault.124 hours = 9 }
+ }
+}
+ft24_step_6 = {
+ if = {
+  limit = { NOT = { has_global_flag = ft_day_6 } has_global_flag = ft_day_5 }
+  set_global_flag = ft_day_6
+  log = "FT24_STEP_6 [Root.GetTag]"
+  set_variable = { ft_control = 9 }
+  add_to_variable = { ft_accept = -2 }
+  clamp_variable = { var = ft_accept min = 0 max = 100 }
+  add_to_variable = { ft_services = -6 }
+  clamp_variable = { var = ft_services min = 0 max = 100 }
+  set_global_flag = ft24_arrived
+  if = { limit = { check_variable = { ft_accept > 59 } } 254 = { add_core_of = FMO transfer_state_to = FMO } }
+  SOV = { add_stability = -0.035 }
+  if = { limit = { is_ai = no } country_event = { id = fault.16 hours = 1 } }
+  SOV = { if = { limit = { is_ai = no } country_event = { id = fault.26 hours = 1 } } }
+  if = { limit = { has_global_flag = ft24_deadline } country_event = { id = fault.107 hours = 24 } }
+ }
+}

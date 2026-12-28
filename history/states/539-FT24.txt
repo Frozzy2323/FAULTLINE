@@ -1,0 +1,3 @@
+state = { id = 539 name = "STATE_539" manpower = 2400000 state_category = pastoral  history = { owner = GAB add_core_of = GAB victory_points = { 5139 1 } buildings = { infrastructure = 2 5139 = { naval_base = 1
+
+			 } } } provinces = { 5139 8207 10948 13210 } }

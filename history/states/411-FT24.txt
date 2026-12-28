@@ -1,0 +1,5 @@
+state = { id = 411 name = "STATE_411" manpower = 4693558 state_category = town  resources = { 
+		oil=12 
+		chromium=7
+		steel=2
+	 } history = { owner = PER add_core_of = PER victory_points = { 2026 1 } victory_points = { 4928 1 } buildings = { infrastructure = 2 } } provinces = { 2026 4928 4983 5067 8074 12756 } }

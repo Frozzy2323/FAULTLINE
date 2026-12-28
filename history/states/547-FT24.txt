@@ -1,0 +1,1 @@
+state = { id = 547 name = "STATE_547" manpower = 17600000 state_category = rural  history = { owner = KEN add_core_of = KEN victory_points = { 1939 2 } buildings = { infrastructure = 2 industrial_complex = 1 } } provinces = { 1939 2066 5079 10962 13135 } }

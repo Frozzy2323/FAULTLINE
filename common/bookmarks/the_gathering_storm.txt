@@ -1,0 +1,13 @@
+bookmarks = {
+ bookmark = {
+  name = ft_june
+  desc = ft_june_desc
+  date = 2023.6.23.9
+  picture = GFX_ft_bookmark
+  default = yes
+  default_country = FMO
+  FMO = { history = ft_intro_FMO ideology = neutrality focuses = { ft_n1 ft_n6 ft_n7 } }
+  SOV = { history = ft_intro_SOV ideology = neutrality focuses = { ft_r1 ft_r5 ft_r8 } }
+  effect = { randomize_weather = 12345 }
+ }
+}

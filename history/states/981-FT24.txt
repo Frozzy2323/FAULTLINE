@@ -1,0 +1,4 @@
+state = { id = 981 name = "STATE_981" manpower = 9999986 state_category = rural  resources = { 
+		chromium = 16
+		tungsten = 4
+	 } history = { owner = ZAM add_core_of = ZAM victory_points = { 697 1 } buildings = { infrastructure = 1 } } provinces = { 697 7872 10538 12677 } }

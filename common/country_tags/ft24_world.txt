@@ -1,0 +1,12 @@
+BRU = "countries/FT24_BRU.txt"
+COM = "countries/FT24_COM.txt"
+CVE = "countries/FT24_CVE.txt"
+ETM = "countries/FT24_ETM.txt"
+MSH = "countries/FT24_MSH.txt"
+MUS = "countries/FT24_MUS.txt"
+NKR = "countries/FT24_NKR.txt"
+PLW = "countries/FT24_PLW.txt"
+SEY = "countries/FT24_SEY.txt"
+SSD = "countries/FT24_SSD.txt"
+STP = "countries/FT24_STP.txt"
+

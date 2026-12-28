@@ -1,0 +1,4 @@
+NDefines.NGame.START_DATE = "2023.6.23.9"
+NDefines.NGame.END_DATE = "2035.1.1.1"
+NDefines.NFocus.FOCUS_POINT_DAYS = 1
+NDefines.NFocus.MAX_SAVED_FOCUS_PROGRESS = 1

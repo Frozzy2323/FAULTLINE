@@ -1,0 +1,5 @@
+state = { id = 21 name = "STATE_21" manpower = 2371012 state_category = city  resources = { 
+		aluminium=60 
+	 } history = { owner = FRA add_core_of = FRA victory_points = { 11834 10 } buildings = { infrastructure = 3 industrial_complex = 1 arms_factory = 1 dockyard = 1 11834 = { naval_base = 3
+				coastal_bunker = 1
+			 } } } provinces = { 958 3762 11834 11849 11875 } }

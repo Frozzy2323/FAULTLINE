@@ -1,0 +1,2 @@
+state = { id = 914 name = "STATE_914" manpower = 18 state_category = tiny_island  history = { owner = NOR add_core_of = NOR buildings = { infrastructure = 1 13272 = { naval_base = 1
+			 } } } provinces = { 13272 } }

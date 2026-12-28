@@ -1,0 +1,1 @@
+state = { id = 858 name = "STATE_858" manpower = 862 state_category = pastoral  history = { owner = SAU add_core_of = SAU buildings = { infrastructure = 1 } } provinces = { 5006 8030 10870 12768 } }

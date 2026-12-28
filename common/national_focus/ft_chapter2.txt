@@ -1,0 +1,367 @@
+focus_tree = {
+ id = ft24_chapter
+ country = { base = 0 modifier = { add = 500 original_tag = FMO has_global_flag = ft24_cabinet } }
+ default = no
+ initial_show_position = { x = 8 y = 0 }
+ continuous_focus_position = { x = 2600 y = 1350 }
+ focus = {
+  id = ft_p1
+  icon = GFX_goal_ft_p1
+  x = 8
+  y = 0
+  cost = 30
+
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_political_power = 75 country_event = { id = fault.201 hours = 2 } }
+ }
+ focus = {
+  id = ft_p2
+  icon = GFX_goal_ft_p2
+  x = 2
+  y = 1
+  cost = 30
+  prerequisite = { focus = ft_p1 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_political_power = 80 add_stability = -0.025 }
+ }
+ focus = {
+  id = ft_p3
+  icon = GFX_goal_ft_p3
+  x = 1
+  y = 2
+  cost = 30
+  prerequisite = { focus = ft_p2 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_stability = 0.03 }
+ }
+ focus = {
+  id = ft_p4
+  icon = GFX_goal_ft_p4
+  x = 1
+  y = 3
+  cost = 30
+  prerequisite = { focus = ft_p3 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_political_power = 60 add_stability = -0.02 }
+ }
+ focus = {
+  id = ft_p5
+  icon = GFX_goal_ft_p5
+  x = 3
+  y = 2
+  cost = 30
+  prerequisite = { focus = ft_p2 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { country_event = { id = fault.202 hours = 1 } }
+ }
+ focus = {
+  id = ft_p6
+  icon = GFX_goal_ft_p6
+  x = 3
+  y = 3
+  cost = 30
+  prerequisite = { focus = ft_p5 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_stability = 0.035 add_political_power = -20 }
+ }
+ focus = {
+  id = ft_p7
+  icon = GFX_goal_ft_p7
+  x = 2
+  y = 4
+  cost = 30
+  prerequisite = { focus = ft_p4 }
+  prerequisite = { focus = ft_p6 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_war_support = 0.04 add_political_power = 20 }
+ }
+ focus = {
+  id = ft_p8
+  icon = GFX_goal_ft_p8
+  x = 1
+  y = 5
+  cost = 30
+  prerequisite = { focus = ft_p7 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_political_power = 50 }
+ }
+ focus = {
+  id = ft_p9
+  icon = GFX_goal_ft_p9
+  x = 3
+  y = 5
+  cost = 30
+  prerequisite = { focus = ft_p7 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { country_event = { id = fault.203 hours = 2 } }
+ }
+ focus = {
+  id = ft_p10
+  icon = GFX_goal_ft_p10
+  x = 2
+  y = 6
+  cost = 30
+  prerequisite = { focus = ft_p8 }
+  prerequisite = { focus = ft_p9 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_stability = 0.04 add_political_power = 15 }
+ }
+ focus = {
+  id = ft_p11
+  icon = GFX_goal_ft_p11
+  x = 2
+  y = 7
+  cost = 30
+  prerequisite = { focus = ft_p10 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_ideas = ft24_vertical }
+ }
+ focus = {
+  id = ft_p12
+  icon = GFX_goal_ft_p12
+  x = 8
+  y = 1
+  cost = 30
+  prerequisite = { focus = ft_p1 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_political_power = 45 }
+ }
+ focus = {
+  id = ft_p13
+  icon = GFX_goal_ft_p13
+  x = 7
+  y = 2
+  cost = 30
+  prerequisite = { focus = ft_p12 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_stability = 0.04 add_political_power = -15 }
+ }
+ focus = {
+  id = ft_p14
+  icon = GFX_goal_ft_p14
+  x = 7
+  y = 3
+  cost = 30
+  prerequisite = { focus = ft_p13 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { country_event = { id = fault.204 hours = 1 } }
+ }
+ focus = {
+  id = ft_p15
+  icon = GFX_goal_ft_p15
+  x = 9
+  y = 2
+  cost = 30
+  prerequisite = { focus = ft_p12 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { 653 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } }
+ }
+ focus = {
+  id = ft_p16
+  icon = GFX_goal_ft_p16
+  x = 9
+  y = 3
+  cost = 30
+  prerequisite = { focus = ft_p15 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { 251 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } add_political_power = 15 }
+ }
+ focus = {
+  id = ft_p17
+  icon = GFX_goal_ft_p17
+  x = 8
+  y = 4
+  cost = 30
+  prerequisite = { focus = ft_p14 }
+  prerequisite = { focus = ft_p16 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { 252 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } }
+ }
+ focus = {
+  id = ft_p18
+  icon = GFX_goal_ft_p18
+  x = 7
+  y = 5
+  cost = 30
+  prerequisite = { focus = ft_p17 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { 218 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } }
+ }
+ focus = {
+  id = ft_p19
+  icon = GFX_goal_ft_p19
+  x = 9
+  y = 5
+  cost = 30
+  prerequisite = { focus = ft_p17 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { 195 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } }
+ }
+ focus = {
+  id = ft_p20
+  icon = GFX_goal_ft_p20
+  x = 8
+  y = 6
+  cost = 30
+  prerequisite = { focus = ft_p18 }
+  prerequisite = { focus = ft_p19 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { country_event = { id = fault.205 hours = 2 } }
+ }
+ focus = {
+  id = ft_p21
+  icon = GFX_goal_ft_p21
+  x = 8
+  y = 7
+  cost = 30
+  prerequisite = { focus = ft_p20 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_ideas = ft24_rebuild }
+ }
+ focus = {
+  id = ft_p22
+  icon = GFX_goal_ft_p22
+  x = 14
+  y = 1
+  cost = 30
+  prerequisite = { focus = ft_p1 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_stability = 0.025 add_political_power = 20 }
+ }
+ focus = {
+  id = ft_p23
+  icon = GFX_goal_ft_p23
+  x = 13
+  y = 2
+  cost = 30
+  prerequisite = { focus = ft_p22 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_stability = 0.04 }
+ }
+ focus = {
+  id = ft_p24
+  icon = GFX_goal_ft_p24
+  x = 13
+  y = 3
+  cost = 30
+  prerequisite = { focus = ft_p23 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { 260 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } }
+ }
+ focus = {
+  id = ft_p25
+  icon = GFX_goal_ft_p25
+  x = 15
+  y = 2
+  cost = 30
+  prerequisite = { focus = ft_p22 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_research_slot = 1 }
+ }
+ focus = {
+  id = ft_p26
+  icon = GFX_goal_ft_p26
+  x = 15
+  y = 3
+  cost = 30
+  prerequisite = { focus = ft_p25 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_stability = 0.03 add_political_power = 10 }
+ }
+ focus = {
+  id = ft_p27
+  icon = GFX_goal_ft_p27
+  x = 14
+  y = 4
+  cost = 30
+  prerequisite = { focus = ft_p24 }
+  prerequisite = { focus = ft_p26 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { country_event = { id = fault.206 hours = 1 } }
+ }
+ focus = {
+  id = ft_p28
+  icon = GFX_goal_ft_p28
+  x = 13
+  y = 5
+  cost = 30
+  prerequisite = { focus = ft_p27 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_stability = 0.03 add_political_power = -10 }
+ }
+ focus = {
+  id = ft_p29
+  icon = GFX_goal_ft_p29
+  x = 15
+  y = 5
+  cost = 30
+  prerequisite = { focus = ft_p27 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_war_support = 0.025 add_stability = 0.02 }
+ }
+ focus = {
+  id = ft_p30
+  icon = GFX_goal_ft_p30
+  x = 14
+  y = 6
+  cost = 30
+  prerequisite = { focus = ft_p28 }
+  prerequisite = { focus = ft_p29 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_stability = 0.04 remove_ideas = ft_debt }
+ }
+ focus = {
+  id = ft_p31
+  icon = GFX_goal_ft_p31
+  x = 14
+  y = 7
+  cost = 30
+  prerequisite = { focus = ft_p30 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { add_ideas = ft24_regions remove_ideas = ft_vacuum }
+ }
+ focus = {
+  id = ft_p32
+  icon = GFX_goal_ft_p32
+  x = 8
+  y = 8
+  cost = 30
+  prerequisite = { focus = ft_p11 }
+  prerequisite = { focus = ft_p21 }
+  prerequisite = { focus = ft_p31 }
+  available = { has_global_flag = ft24_cabinet }
+  ai_will_do = { factor = 0 }
+  completion_reward = { country_event = { id = fault.207 hours = 2 } }
+ }
+}

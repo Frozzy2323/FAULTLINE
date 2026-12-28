@@ -1,0 +1,1 @@
+capital = 608 set_popularities = { communism = 100 } set_politics = { ruling_party = communism elections_allowed = no } set_research_slots = 1 set_stability = 0.58 set_war_support = 0.21 set_political_power = 55 recruit_character = ft_leader_PRC

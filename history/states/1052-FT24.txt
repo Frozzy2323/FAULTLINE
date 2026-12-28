@@ -1,0 +1,4 @@
+state = { id = 1052 name = "STATE_1052" manpower = 4561884 state_category = small_island  resources = { 
+		
+	 } history = { owner = INS add_core_of = INS victory_points = { 13386 3 } buildings = { infrastructure = 1 13386 = { naval_base = 1
+			 } } } provinces = { 4273 13386 13385 } }

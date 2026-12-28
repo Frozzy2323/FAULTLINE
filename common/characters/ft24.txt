@@ -1,0 +1,42 @@
+characters = {
+ ft_leader_FMO = {
+  name = ft_leader_FMO
+  portraits = { civilian = { large = "gfx/ft/faces/0.dds" } }
+  country_leader = { ideology = despotism expire = "2050.1.1" }
+ }
+ ft_leader_SOV = {
+  name = ft_leader_SOV
+  portraits = { civilian = { large = "gfx/ft/faces/1.dds" } }
+  country_leader = { ideology = despotism expire = "2050.1.1" }
+ }
+ ft_leader_UKR = {
+  name = ft_leader_UKR
+  portraits = { civilian = { large = "gfx/ft/faces/2.dds" } }
+  country_leader = { ideology = liberalism expire = "2050.1.1" }
+ }
+ ft_leader_USA = {
+  name = ft_leader_USA
+  portraits = { civilian = { large = "gfx/ft/faces/3.dds" } }
+  country_leader = { ideology = liberalism expire = "2050.1.1" }
+ }
+ ft_leader_ENG = {
+  name = ft_leader_ENG
+  portraits = { civilian = { large = "gfx/ft/faces/4.dds" } }
+  country_leader = { ideology = conservatism expire = "2050.1.1" }
+ }
+ ft_leader_FRA = {
+  name = ft_leader_FRA
+  portraits = { civilian = { large = "gfx/ft/faces/5.dds" } }
+  country_leader = { ideology = liberalism expire = "2050.1.1" }
+ }
+ ft_leader_GER = {
+  name = ft_leader_GER
+  portraits = { civilian = { large = "gfx/ft/faces/6.dds" } }
+  country_leader = { ideology = conservatism expire = "2050.1.1" }
+ }
+ ft_leader_PRC = {
+  name = ft_leader_PRC
+  portraits = { civilian = { large = "gfx/ft/faces/7.dds" } }
+  country_leader = { ideology = marxism expire = "2050.1.1" }
+ }
+}

@@ -1,0 +1,2 @@
+state = { id = 1022 name = "STATE_1022" manpower = 38114 state_category = enclave impassable = yes resources = { 
+	 } history = { owner = INS add_core_of = INS buildings = { infrastructure = 0 } } provinces = { 1230 2047 2170 2184 2222 4335 5176 5226 7424 8221 } }
