@@ -592,7 +592,7 @@ guiTypes = {
 		instantTextBoxType = {
 			name = "bookmark_title"
 			position = { x = 25 y = 305 }
-			font = "hoi4_typewriter22"
+			font = "hoi_20bs"
 			borderSize = {x = 0 y = 0}
 			maxWidth = 340
 			maxHeight = 30
@@ -602,7 +602,7 @@ guiTypes = {
 		instantTextBoxType = {
 			name = "bookmark_desc"
 			position = { x = 25 y = 330 }
-			font = "hoi4_typewriter16"
+			font = "hoi_16mbs"
 			borderSize = {x = 0 y = 0}
 			maxWidth = 540
 			maxHeight = 30
@@ -746,7 +746,7 @@ guiTypes = {
 		instantTextBoxType = {
 			name = "info_title"
 			position = { x = 10 y = 462 }
-			font = "hoi4_typewriter22"
+			font = "hoi_20bs"
 			borderSize = {x = 0 y = 0}
 			text = "FE_COUNTRY_INFO_TITLE"
 			maxWidth = 340
@@ -761,7 +761,7 @@ guiTypes = {
 			instantTextBoxType = {
 				name = "leader_label"
 				position = { x = 0 y = -5 }
-				font = "hoi4_typewriter16"
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
 				text = "LEADER"
 				maxWidth = 340
@@ -772,7 +772,7 @@ guiTypes = {
 				name = "leader"
 				position = { x = 0 y = 12 }
 				textureFile = ""
-				font = "hoi4_typewriter16"
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
 				text = ""
 				maxWidth = 340
@@ -783,7 +783,7 @@ guiTypes = {
 				name = "ideology_label"
 				position = { x = 0 y = 35 }
 				textureFile = ""
-				font = "hoi4_typewriter16"
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
 				text = "IDEOLOGY"
 				maxWidth = 340
@@ -793,7 +793,7 @@ guiTypes = {
 			instantTextBoxType = {
 				name = "ideology"
 				position = { x = 0 y = 52 }
-				font = "hoi4_typewriter16"
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
 				maxWidth = 340
 				format = left
@@ -802,7 +802,7 @@ guiTypes = {
 			instantTextBoxType = {
 				name = "government_label"
 				position = { x = 0 y = 75 }
-				font = "hoi4_typewriter16"
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
 				text = "GOVERNMENT"
 				maxWidth = 340
@@ -812,7 +812,7 @@ guiTypes = {
 			instantTextBoxType = {
 				name = "government"
 				position = { x = 0 y = 92 }
-				font = "hoi4_typewriter16"
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
 				text = "FE_INTERESTING_COUNTRIES"
 				maxWidth = 340
@@ -822,7 +822,7 @@ guiTypes = {
 			instantTextBoxType = {
 				name = "elections_label"
 				position = { x = 0 y = 115 }
-				font = "hoi4_typewriter16"
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
 				text = "ELECTIONS"
 				maxWidth = 340
@@ -832,7 +832,7 @@ guiTypes = {
 			instantTextBoxType = {
 				name = "elections"
 				position = { x = 0 y = 132 }
-				font = "hoi4_typewriter16"
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
 				maxWidth = 340
 				format = left
@@ -841,7 +841,7 @@ guiTypes = {
 			instantTextBoxType = {
 				name = "party_label"
 				position = { x = 0 y = 155 }
-				font = "hoi4_typewriter16"
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
 				text = "RULING_PARTY"
 				maxWidth = 340
@@ -851,7 +851,7 @@ guiTypes = {
 			instantTextBoxType = {
 				name = "party"
 				position = { x = 0 y = 172 }
-				font = "hoi4_typewriter16"
+				font = "hoi_16mbs"
 				borderSize = {x = 0 y = 0}
 				maxWidth = 340
 				format = left
@@ -930,7 +930,7 @@ guiTypes = {
 		instantTextBoxType = {
 			name = "history_title"
 			position = { x = 830 y = 462 }
-			font = "hoi4_typewriter22"
+			font = "hoi_20bs"
 			borderSize = {x = 0 y = 0}
 			text = "FE_COUNTRY_HISTORY_TITLE"
 			maxWidth = 340
@@ -941,7 +941,7 @@ guiTypes = {
 		instantTextBoxType = {
 			name = "history"
 			position = { x = 810 y = 502 }
-			font = "hoi4_typewriter16"
+			font = "hoi_16mbs"
 			borderSize = {x = 0 y = 0}
 			maxWidth = 380
 			maxHeight = 30
@@ -1017,6 +1017,9 @@ guiTypes = {
 
 	containerWindowType = {
 		name ="gamesetup_country_details"
+		position = { x=20 y =-490}
+		show_position = { x=20 y =90}
+		animation_type = deceleratname ="gamesetup_country_details"
 		position = { x=20 y =-490}
 		show_position = { x=20 y =90}
 		animation_type = decelerated
@@ -1206,10 +1209,7 @@ guiTypes = {
 		}
 	}
 
-	containerWindowType = {
-		name ="gamesetup_multiplayer_settings_window"
-		position = { x=0 y=196}
-		show_position = { x=5 y =-261}
+	 =-261}
 		animation_type = decelerated
 		animation_time = 1000
 
