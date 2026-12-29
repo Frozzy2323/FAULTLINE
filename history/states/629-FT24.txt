@@ -1,1 +1,1 @@
-state = { id = 629 name = "STATE_629" manpower = 1002655 state_category = town  history = { owner = USA add_core_of = USA victory_points = { 4180 15 } victory_points = { 12021 3 } buildings = { infrastructure = 2 } } provinces = { 4180 7112 7195 10048 12021 } }
+state = { id = 629 name = "STATE_629" manpower = 1435138 state_category = town  history = { owner = USA add_core_of = USA victory_points = { 4180 15 } victory_points = { 12021 3 } buildings = { infrastructure = 2 } } provinces = { 4180 7112 7195 10048 12021 } }

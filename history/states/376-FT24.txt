@@ -1,4 +1,4 @@
-state = { id = 376 name = "STATE_376" manpower = 1152318 state_category = rural  resources = { 
+state = { id = 376 name = "STATE_376" manpower = 2114371 state_category = rural  resources = { 
 		oil=8 
 		aluminium=30 
 		coal = 5 

@@ -1,2 +1,2 @@
-state = { id = 1072 name = "STATE_1072" manpower = 117634 state_category = tiny_island  history = { owner = USA add_core_of = USA victory_points = { 13080 1 } buildings = { infrastructure = 1 13080 = { naval_base = 1
+state = { id = 1072 name = "STATE_1072" manpower = 49000 state_category = tiny_island  history = { owner = USA add_core_of = USA victory_points = { 13080 1 } buildings = { infrastructure = 1 13080 = { naval_base = 1
 			 } } } provinces = { 13080 } }

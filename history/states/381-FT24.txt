@@ -1,3 +1,3 @@
-state = { id = 381 name = "STATE_381" manpower = 614013 state_category = rural  resources = { 
+state = { id = 381 name = "STATE_381" manpower = 584057 state_category = rural  resources = { 
 		coal = 7 
 	 } history = { owner = USA add_core_of = USA buildings = { infrastructure = 2 } } provinces = { 1815 4610 4723 4794 4820 7688 7814 7888 10640 10711 12561 12633 12651 } }

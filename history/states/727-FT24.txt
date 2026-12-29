@@ -1,4 +1,4 @@
-state = { id = 727 name = "STATE_727" manpower = 14610 state_category = small_island  history = { owner = USA add_core_of = USA buildings = { infrastructure = 1 13048 = { naval_base = 1
+state = { id = 727 name = "STATE_727" manpower = 0 state_category = small_island  history = { owner = USA add_core_of = USA buildings = { infrastructure = 1 13048 = { naval_base = 1
 			 } 13049 = { naval_base = 1
 			 } 13053 = { naval_base = 1
 			 } } } provinces = { 13048 13049 13053 } }
