@@ -1,1 +1,1 @@
-state = { id = 654 name = "STATE_654" manpower = 198749 state_category = wasteland  history = { owner = SOV add_core_of = SOV victory_points = { 4800 1 } buildings = { infrastructure = 1 } } provinces = { 4781 4800 10531 10713 12509 } }
+state = { id = 654 name = "STATE_654" manpower = 216000 state_category = wasteland  history = { owner = SOV add_core_of = SOV victory_points = { 4800 1 } buildings = { infrastructure = 1 } } provinces = { 4781 4800 10531 10713 12509 } }

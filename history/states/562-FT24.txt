@@ -1,1 +1,1 @@
-state = { id = 562 name = "STATE_562" manpower = 82188 state_category = pastoral  history = { owner = SOV add_core_of = SOV buildings = { infrastructure = 1 } } provinces = { 1714 1805 4810 4881 7772 10572 10598 11607 12518 12551 12650 } }
+state = { id = 562 name = "STATE_562" manpower = 179567 state_category = pastoral  history = { owner = SOV add_core_of = SOV buildings = { infrastructure = 1 } } provinces = { 1714 1805 4810 4881 7772 10572 10598 11607 12518 12551 12650 } }

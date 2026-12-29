@@ -1,4 +1,4 @@
-state = { id = 234 name = "STATE_234" manpower = 3758989 state_category = city  resources = { 
+state = { id = 234 name = "STATE_234" manpower = 5116288 state_category = city  resources = { 
 		tungsten=17 
 		oil=12 
 	 } history = { owner = SOV add_core_of = SOV victory_points = { 719 3 } victory_points = { 765 1 } victory_points = { 3720 1 } victory_points = { 3734 10 } victory_points = { 6741 3 } buildings = { infrastructure = 3 industrial_complex = 1 719 = { naval_base = 3

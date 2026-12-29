@@ -1,4 +1,4 @@
-state = { id = 537 name = "STATE_537" manpower = 429766 state_category = rural  resources = { 
+state = { id = 537 name = "STATE_537" manpower = 366736 state_category = rural  resources = { 
 		
 		coal = 2 
 	 } history = { owner = SOV add_core_of = SOV victory_points = { 12446 1 } buildings = { infrastructure = 2 12446 = { naval_base = 1
