@@ -1019,9 +1019,6 @@ guiTypes = {
 		name ="gamesetup_country_details"
 		position = { x=20 y =-490}
 		show_position = { x=20 y =90}
-		animation_type = deceleratname ="gamesetup_country_details"
-		position = { x=20 y =-490}
-		show_position = { x=20 y =90}
 		animation_type = decelerated
 		animation_time = 1000
 		size = { width=664 height=406}
@@ -1209,7 +1206,10 @@ guiTypes = {
 		}
 	}
 
-	 =-261}
+	containerWindowType = {
+		name ="gamesetup_multiplayer_settings_window"
+		position = { x=0 y=196}
+		show_position = { x=5 y =-261}
 		animation_type = decelerated
 		animation_time = 1000
 
