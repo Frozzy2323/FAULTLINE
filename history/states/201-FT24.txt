@@ -1,2 +1,2 @@
-state = { id = 201 name = "STATE_201" manpower = 1315725 state_category = town  history = { owner = UKR add_core_of = UKR victory_points = { 6593 5 } victory_points = { 11477 3 } buildings = { infrastructure = 3 6593 = { bunker = 1 
+state = { id = 201 name = "STATE_201" manpower = 1385958 state_category = town  history = { owner = UKR add_core_of = UKR victory_points = { 6593 5 } victory_points = { 11477 3 } buildings = { infrastructure = 3 6593 = { bunker = 1 
 			 } } } provinces = { 441 550 3470 3570 6593 9466 9493 9533 11464 11477 11490 11514 } }
