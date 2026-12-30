@@ -1,3 +1,3 @@
-state = { id = 80 name = "STATE_80" manpower = 496482 state_category = rural  resources = { 
+state = { id = 80 name = "STATE_80" manpower = 471323 state_category = rural  resources = { 
 		coal = 2 
 	 } history = { owner = UKR add_core_of = UKR victory_points = { 577 5 } buildings = { infrastructure = 3 arms_factory = 1 } } provinces = { 577 9548 } }
